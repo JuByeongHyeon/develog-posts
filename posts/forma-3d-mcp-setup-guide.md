@@ -1,4 +1,4 @@
-# Forma(포르마) MCP 설정 방법, 블렌더 없이 Claude Code가 3D 부품 만들고 PNG까지 그려 준다
+# Sculta(옛 Forma) MCP 설정 방법, 블렌더 없이 3D 부품·PNG까지
 
 > 디벨로그에서 쓴 글 · 2026-12-04
 >
@@ -6,7 +6,7 @@
 
 > **요약**
 >
-> - Forma는 AI 에이전트가 3D 부품을 만들도록 만든 가벼운 3D 모델링 엔진이에요. 블렌더 없이 짧은 한 줄 문법으로 모양을 만들어요.
+> - Sculta(옛 이름 Forma)는 AI 에이전트가 3D 부품을 만들도록 만든 가벼운 3D 모델링 엔진이에요. 블렌더 없이 짧은 한 줄 문법으로 모양을 만들어요.
 > - npm 한 줄로 부품을 만들고 PNG·GLB·SVG로 내보낸 뒤, Claude Code에 MCP 서버로 연결해 `✔ Connected`까지 확인했어요.
 > - 순서: npx로 맛보기 → 버전 고정해서 설치 → `claude mcp add` → 연결 확인
 > - 버전: forma-3d 0.4.4, Claude Code 2.1.336, Node v22.23.5
@@ -14,9 +14,11 @@
 
 2026년 12월 4일, 리눅스 컨테이너(Docker)에서 forma-3d 0.4.4로 직접 해 본 내용이에요.
 
+12월 7일에 Forma가 Sculta로 이름을 바꿨어요. 새 npm 패키지는 `sculta-3d`, 명령은 `sculta`·`sculta-mcp`예요(공식 README 기준). 이 글의 `forma-3d@0.4.4` 명령은 지금도 깔리지만 「Renamed to sculta-3d」 경고가 떠요. 아래는 이름이 바뀌기 전 0.4.4로 해 본 내용이에요.
+
 Forma MCP를 쓰려면 `npm i -g forma-3d@0.4.4`로 설치하고 `claude mcp add forma -- forma-3d-mcp` 한 줄로 Claude Code에 연결하면 돼요. 블렌더는 깔 필요가 없어요.
 
-## Forma란?
+## Sculta(옛 Forma)란?
 
 Forma는 AI 에이전트용 3D 모델링 엔진이에요. Rust로 만들었고, npm에는 WebAssembly(WASM)로 들어 있어요. 블렌더를 켜고 파이썬(bpy)을 짜는 대신, `box(4, 2, 0.4) | cut(cyl(0.5, 1))`처럼 모양과 작업을 `|`로 이어 붙이는 Forma-Pipe 문법을 써요.
 
@@ -219,9 +221,13 @@ npx가 늦게 뜨는 경우예요. `npm i -g forma-3d@0.4.4`로 설치하고 `cl
 
 README와 `--help` 기준으로 `.stl`, `.3mf`, `.step`으로 내보낼 수 있어요. 실제 출력은 이번엔 안 해 봤어요.
 
+### Q. Forma와 Sculta는 같은 건가요?
+
+네. 12월 7일에 Forma가 Sculta로 이름을 바꿨어요. GitHub 주소는 wrong-nebula/sculta, npm 패키지는 `sculta-3d`예요.
+
 ## 출처
 
-- Forma GitHub 저장소: [https://github.com/wrong-nebula/forma](https://github.com/wrong-nebula/forma)
+- Sculta(옛 Forma) GitHub 저장소: [https://github.com/wrong-nebula/sculta](https://github.com/wrong-nebula/sculta)
 - Forma v0.4.4 릴리스: [https://github.com/wrong-nebula/forma/releases/tag/v0.4.4](https://github.com/wrong-nebula/forma/releases/tag/v0.4.4)
 - 만든 사람의 X 글과 커뮤니티 노트: [https://x.com/WrongNebula/status/2128203228391395390](https://x.com/WrongNebula/status/2128203228391395390)
 - Claude Code MCP 공식 문서: [https://code.claude.com/docs/en/mcp](https://code.claude.com/docs/en/mcp)
