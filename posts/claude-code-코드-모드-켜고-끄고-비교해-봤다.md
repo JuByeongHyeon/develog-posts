@@ -9,7 +9,7 @@
 > - Claude Code에는 도구를 하나씩 안 부르고, 코드로 한 번에 돌리는 "코드 모드"가 있다.
 > - 아직 실험 기능이다. 2.1.323부터 들어 있고, 기본은 꺼져 있다.
 > - 코드 모드를 킨것과 안 킨것을 비교해보았다.  
-> => 파일 30개를 하나씩 보는 일은 80초가 20초가 됐다(한 번 잰 값).
+> => 파일 30개를 하나씩 보는 일은 80초가 20초가 됐다(11월 18일 2.1.327에서 한 번 잰 값).
 > - 켜는 게 귀찮으면 Claude한테 "코드 모드 켜 줘"라고 시키면 된다.
 
 ---
@@ -26,6 +26,8 @@
 
 그래서 오늘은 새로 설치할 게 아니라, Claude Code에 들어 있는 기능 하나를 가져와 보았다.  
 앤트로픽에서 얘기하기론, 아직 실험 기능이라고 해서 기본적으로 적용은 되어있지 않다.
+
+12월 19일 추가: 공식 문서와 변경 기록을 다시 확인해서(최신 2.1.353 기준) 두 군데를 고쳤다. Bedrock 같은 클라우드는 2.1.331부터 되고, 10분 제한은 2.1.328부터 권한 창에서 기다린 시간을 안 센다. 비교 결과는 11월 18일 2.1.327에서 잰 그대로 뒀다.
 
 ---
 
@@ -85,9 +87,9 @@ CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1 claude
 
 - 터미널에서만 된다. VS Code 패널이나 데스크톱 앱에선 안 된단다.
 - 켜 두면 크롬 조작(Claude in Chrome)이랑 원격 조종(Remote Control)은 못 쓴다. => 이런...
-- 코드 하나가 10분 넘게 걸리면 멈춘다. 권한 물어볼 때 대답이 늦어도 그 시간에 들어간다.
+- 코드 하나가 10분 넘게 걸리면 멈춘다. 예전엔 권한 물어볼 때 대답이 늦어도 그 시간에 들어갔는데, 2.1.328부터는 기본(Manual) 모드나 acceptEdits 모드에서 권한 창에 머문 시간은 안 센다. auto나 bypassPermissions 모드로 시작하면 코드를 뒤에서 돌려 두고 대화를 이어 갈 수 있고, 이때는 최대 2시간이다.
 - 버전이 맞아도 계정에 따라 아직 안 열렸을 수 있단다.
-- 회사에서 Bedrock 같은 클라우드를 거쳐 쓰고 있으면 안 된다.
+- Bedrock 같은 클라우드를 거쳐 쓰는 건 처음엔 안 됐는데, 2.1.331부터 된다(Amazon Bedrock, Google Cloud Agent Platform, Microsoft Foundry). 다만 회사 LLM 게이트웨이를 거치면 아직 안 되고, 로그인 방식에 따라 조건이 더 붙는다.
 
 코드 안에서 돌린 명령도 원래 걸어 둔 권한 규칙을 똑같이 탄다.  
 딱 하나, auto 모드에선 코드를 돌리기 전에 한 번만 검사한단다. 돌리면서 바뀌는 값까지는 못 본다고.
@@ -96,7 +98,7 @@ CLAUDE_CODE_EXPERIMENTAL_CODE_MODE=1 claude
 
 진짜 줄어드나 궁금해서 직접 해 봤다.
 
-작은 JS 프로젝트(파일 30개)를 똑같이 두 개 만들었다. 하나는 코드 모드를 끄고, 하나는 켜고 같은 일을 시켰다. |  
+작은 JS 프로젝트(파일 30개)를 똑같이 두 개 만들었다. 하나는 코드 모드를 끄고, 하나는 켜고 같은 일을 시켰다.  
 Claude Code 2.1.327, 모델은 Opus 5.5다.
 
 첫 번째는 함수 이름 하나를 30개 파일에서 바꾸는 일.
@@ -182,6 +184,7 @@ Anthropic도 도구 하나만 부르거나 중간 결과를 다 보고 판단해
 ## 출처
 
 - Claude Code 문서, Code Mode: [https://code.claude.com/docs/en/code-mode](https://code.claude.com/docs/en/code-mode)
+- Claude Code 변경 기록(CHANGELOG), 2.1.328, 2.1.331 항목: [https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md](https://github.com/anthropics/claude-code/blob/main/CHANGELOG.md)
 - Anthropic 엔지니어링 블로그, 2025-11-04 "Code execution with MCP": [https://www.anthropic.com/engineering/code-execution-with-mcp](https://www.anthropic.com/engineering/code-execution-with-mcp)
 - Anthropic 엔지니어링 블로그, 2025-11-24 "Introducing advanced tool use": [https://www.anthropic.com/engineering/advanced-tool-use](https://www.anthropic.com/engineering/advanced-tool-use)
 - Claude API 문서, Programmatic tool calling: [https://platform.claude.com/docs/en/agents-and-tools/tool-use/programmatic-tool-calling](https://platform.claude.com/docs/en/agents-and-tools/tool-use/programmatic-tool-calling)

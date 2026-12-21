@@ -4,19 +4,40 @@
 >
 > https://develog.develrocket.com/@wnqudgus1234/gta6-patch-notes-korean
 
-GTA 6(GTA6) 패치노트를 한국어로 정리했습니다(12월 9일 기준). 최신은 12월 8일 업데이트(PS5 01.003.001)로 패치노트 항목은 13개이고, 패치노트에 없는 돈복사도 이 패치 뒤 막힌 것으로 나왔습니다. 11월 30일 1.003의 117줄 전체 목록은 아래에 있습니다.
+GTA 6(GTA6) 패치노트를 한국어로 정리했습니다(12월 18일 기준). 최신 패치는 여전히 12월 8일 업데이트(PS5 01.003.001)입니다. 이 패치로 가방 돈복사는 막힌 것으로 보이지만, 그 뒤 새 돈복사 버그 3가지와 은행 털기 버그 1가지가 해외 게임 매체에 보도됐습니다. 11월 30일 1.003의 117줄 전체 목록은 아래에 있습니다.
 
 참고로 GTA6는 12월 11일(한국 시간) 더 게임 어워드 2026에서 올해의 게임(GOTY)을 포함해 8관왕을 했습니다. 수상 결과는 [GTA6 GOTY 8관왕, 붉은사막도 받은 더 게임 어워드 2026 정리](https://develog.develrocket.com/@wnqudgus1234/gta6-goty-tga-2026-winners)에 정리했습니다.
 
-> **요약** (12월 9일 기준, 최신순)
+> **요약** (12월 18일 기준, 최신순)
 >
+> - **12월 8일 패치 뒤 새 돈버그:** 돈복사 버그 3가지와 경찰에 안 걸리는 은행 털기 버그 1가지가 해외 게임 매체에 보도됐습니다(한국 시간 12월 10일, 16일, 17~18일). Rockstar 발표는 없습니다.
+> - **새 패치:** 12월 18일까지 없습니다. 최신은 여전히 12월 8일 01.003.001이고, 다음 패치 날짜도 발표되지 않았습니다.
 > - **12월 8일:** 01.003.001 업데이트. 막혔던 미션 3개(Fully Catered, Power Play, The Cartel Heist)와 수배 레벨 등을 고치고 자동 저장을 개선했습니다(패치노트 13개). 새 콘텐츠는 없습니다.
-> - **돈복사:** 12월 8일 패치 뒤 막힌 것으로 보입니다. 패치노트엔 없지만 GamesRadar+(PS5)와 Insider Gaming(Xbox)이 직접 해 보고 안 된다고 썼습니다.
+> - **가방 돈복사:** 12월 8일 패치 뒤 막힌 것으로 보입니다. 패치노트엔 없지만 GamesRadar+(PS5)와 Insider Gaming(Xbox)이 직접 해 보고 안 된다고 썼습니다.
 > - **11월 30일:** 01.003.000 업데이트. 패치노트 117줄로 지금까지 가장 큰 패치입니다. 이때는 돈복사가 아직 됐습니다.
 > - **11월 23일:** 출시 뒤 첫 패치. 패치노트 7줄.
-> - 다음 패치 날짜는 발표되지 않았습니다.
 
-## 최신: 12월 8일 업데이트 (01.003.001)
+## 최신: 12월 8일 패치 뒤 보도된 새 돈버그 4가지
+
+12월 8일 패치로 가방을 내려놓았다 줍는 돈복사가 막힌 것으로 보인 뒤, 새 방법이 연달아 보도됐습니다. 매체 필자가 직접 해 봤다고 쓴 것은 사다리(TheGamer), 가방 건네기(GamesRadar+, GameRant), 갓 모드(GamesRadar+)입니다. 늪지 마약 벽돌은 유튜버 영상을 매체가 소개한 것이고, 매체가 직접 해 봤다는 내용은 없습니다.
+
+
+| 보도 (한국 시간) | 어떤 버그                                                                                     | 처음 알린 곳         | 보도 매체                                            |
+| ---------- | ----------------------------------------------------------------------------------------- | --------------- | ------------------------------------------------ |
+| 12월 17~18일 | 가방을 다시 줍는 동작을 사다리 오르기로 끊으면 가방 속 물건이 불어남. 제이슨과 루시아 둘이 없어도 한 명으로 됨                          | X에 영상을 올린 플레이어들 | Power Up Gaming, TheGamer                        |
+| 12월 16일    | Cottonmouth Lake(코튼마우스 레이크) 늪지의 망가진 차 트렁크에서 마약 벽돌 3개가 계속 다시 생김. 주워서 팔면 돈이 됨               | 유튜버 Schlayer    | GameRant                                         |
+| 12월 10일    | 제이슨과 루시아가 가방을 건네는 동작을 엄폐나 앉기 동작으로 끊으면 가방 속 물건이 불어남                                        | 플레이어들           | Vice, ComicBook(11일), GamesRadar+, GameRant(13일) |
+| 12월 10일    | 드론 레이스(Top Fun Drone Race) 근처에서 생기는 버그로, 경찰에 걸리지 않는 "갓 모드" 상태가 됨. 돈을 복사하지는 않지만 은행을 털기 쉬워짐 | 유튜버 Musty Sky   | GameRant, GamesRadar+                            |
+
+
+- **12월 17~18일, 사다리:** Power Up Gaming(12월 17일)은 X에 올라온 플레이어 영상을 소개했고, TheGamer(12월 18일)는 직접 해 보니 잘 됐다고 썼습니다. 가방 건네기와 달리 제이슨과 루시아가 함께 있지 않아도 된다는 점이 다릅니다. 두 기사 모두 어느 기기에서 했는지는 적지 않았습니다.
+- **12월 16일, 늪지 마약 벽돌:** GameRant는 12월 8일 업데이트 뒤에도 된다고 썼습니다. 출시 직후 Hamlet 동쪽에서 거의 같은 버그가 나왔는데, 빨리 막혔다는 플레이어 보고가 많았다고도 썼습니다.
+- **12월 10일, 가방 건네기:** 처음에는 엄폐 동작으로 끊는 방법이 보도됐고(Vice, ComicBook), 앉기로 끊는 변형도 나왔습니다(GameRant 12월 13일). 타이밍이 어려워 여러 번 해야 한다고 합니다. 됐다는 플레이어도 있지만, 따라 해도 안 되거나 팔 때 받는 돈이 표시된 값과 다르다는 보고도 있습니다(ComicBook). GamesRadar+ 가이드 필자는 엄폐 방법을, GameRant 가이드 필자는 앉기 방법을 직접 해 본 내용을 적었습니다. GameRant 필자는 가방 값이 매번 두 배가 됐다고 썼고, GamesRadar+는 가방 값이 어느 선에서 더 오르지 않고 너무 여러 번 하면 오히려 줄 수 있다고 썼습니다.
+- **12월 10일, 갓 모드:** 정확한 타이밍과 운이 필요하다고 합니다(GameRant). 이 상태에서는 휴대폰과 미션 지도 표시를 쓸 수 없고(GameRant), 무기 휠과 장물아비도 쓸 수 없다고 합니다(GamesRadar+). GamesRadar+ 가이드 필자는 직접 해 본 내용을 적었습니다.
+
+Rockstar 뉴스와이어와 고객지원 페이지에는 네 버그 모두 언급이 없습니다(12월 18일 확인). 12월 18일까지 새 패치도 없어서, 다음 패치에서 막힐지는 아직 알 수 없습니다. 이 글에서 돈복사 방법은 다루지 않습니다.
+
+## 최신 패치: 12월 8일 업데이트 (01.003.001)
 
 PS5 버전은 01.003.001이고, Xbox는 1.0.3.1로 보도됐습니다. 한국 시간으로는 12월 8일 저녁부터 보도가 나왔습니다. Rockstar는 새 글을 따로 올리지 않고, 11월 30일 패치노트 페이지(930.087.001) 맨 위에 "December 8, 2026" 칸을 붙였습니다. 용량은 PS5 612MB, Xbox 1.77GB입니다(Push Square 기준).
 
@@ -39,9 +60,7 @@ PS5 버전은 01.003.001이고, Xbox는 1.0.3.1로 보도됐습니다. 한국 �
 9. 가까이 가거나 멀어질 때 물체의 화질 단계가 갑자기 툭 바뀌던 문제(LOD 팝)
 10. 지원 언어의 게임 속 글자 문제 여러 건
 
-업데이트 방법, 자주 묻는 질문까지 담은 글은 [GTA6 12월 8일 업데이트 패치노트 한국어 정리](https://develog.develrocket.com/@wnqudgus1234/gta6-update-dec-8)에 있습니다.
-
-## 돈복사, 12월 8일 패치 뒤 막힌 것으로 보입니다
+## 가방 돈복사, 12월 8일 패치 뒤 막힌 것으로 보입니다
 
 
 | 시점                  | 돈복사 (가방 값 불리기)                                  |
@@ -52,32 +71,32 @@ PS5 버전은 01.003.001이고, Xbox는 1.0.3.1로 보도됐습니다. 한국 �
 
 두 패치노트 모두 돈복사 얘기는 없습니다. 막힌 건 스태시 백(Stash Bag, 현금, 보석, 마약 같은 훔친 물건을 담는 가방)을 내려놓았다가 다시 주우면 가방 값이 불어나던 버그입니다.
 
-Rockstar는 이 버그를 막았다고 발표하지 않았습니다. 이미 불린 돈을 회수하는지도 12월 9일까지 발표를 찾지 못했습니다. 이 글에서 돈복사 방법은 다루지 않습니다.
+Rockstar는 이 버그를 막았다고 발표하지 않았습니다. 이미 불린 돈을 회수하는지도 12월 18일까지 발표를 찾지 못했습니다.
 
 ## 자주 나온 버그, 지금은 고쳐졌을까?
 
 
-| 증상                                      | 최신 상태 (12월 8일 패치까지)                                         | 부록 위치      |
-| --------------------------------------- | ----------------------------------------------------------- | ---------- |
-| 돈복사 (가방 값 불리기)                          | 12월 8일 패치 뒤 막힌 것으로 보임 (패치노트엔 없음, 매체 테스트)                    | 없음         |
-| "Fully Catered" 미션이 두 번 뜨고 안 끝남         | 12월 8일에 고쳐짐 (1.003에서는 껐다 켜면 풀리는 정도)                         | 핵심 4       |
-| "Power Play"에서 사진을 못 찍거나 화이트보드를 못 뒤집음   | 12월 8일에 고쳐짐                                                 | 12월 8일     |
-| "The Cartel Heist"에서 죽으면 폭발물 가방이 사라짐    | 12월 8일에 고쳐짐                                                 | 12월 8일     |
-| 자동 저장이 제대로 안 됨                          | 11월 23일에 고침, 11월 30일에 "자동 저장할 수 없음" 경고 오류 고침, 12월 8일에 다시 개선 | 핵심 13      |
-| 수배가 이상하게 붙거나 안 바뀜                       | 11월 30일에 고쳐짐, 12월 8일에 한 번 더                                 | 경찰 2       |
-| 챕터 3 "Missing Tourists" 끝나고 캐릭터 교대가 안 됨 | 11월 30일에 고쳐짐                                                | 핵심 5       |
-| 스토리 미션이 안 뜨거나 진행이 막힘                    | 11월 30일에 상당수 고쳐짐                                            | 핵심 1, 3    |
-| "It's a Date" 표시가 지도에서 사라짐              | 11월 30일에 고쳐짐                                                | 핵심 6       |
-| 챕터 2에서 시간이 안 흐름                         | 11월 30일에 고쳐짐                                                | 핵심 9       |
-| 게임이 튕김                                  | 11월 30일에 상당수 고쳐짐                                            | 핵심 11      |
-| 검은 화면에서 멈춤                              | 11월 30일에 고쳐짐                                                | 핵심 10      |
-| 날씨가 안 바뀌거나 너무 빨리 바뀜                     | 11월 30일에 고쳐짐                                                | 핵심 8       |
-| 벅미(BuckMe) 이자가 안 들어옴                    | 11월 30일에 고쳐짐                                                | 핵심 20      |
-| 옷장에서 산 옷이 사라짐                           | 11월 30일에 고쳐짐                                                | 상점 6       |
-| 휴대폰 앱이 전부 "사용 불가"                       | 11월 30일에 고쳐짐                                                | 화면 5       |
-| 스턴트 점프를 다 했는데 보상이 없음                    | 11월 30일에 고쳐짐                                                | 게임플레이 1    |
-| PS5 화면이 흐려짐 (다운그레이드?)                   | 공식 언급 없음. 아래 "PS5 화면이 흐려졌다면" 참고                             | 그래픽 15, 17 |
-| 새 스토리 / 새 콘텐츠                           | 없음                                                          | 없음         |
+| 증상                                      | 최신 상태 (12월 8일 패치까지)                                                         | 부록 위치      |
+| --------------------------------------- | --------------------------------------------------------------------------- | ---------- |
+| 돈복사                                     | 가방 돈복사는 12월 8일 패치 뒤 막힌 것으로 보임 (패치노트엔 없음, 매체 테스트). 그 뒤 새 돈버그 4가지 보도 (맨 위 참고) | 없음         |
+| "Fully Catered" 미션이 두 번 뜨고 안 끝남         | 12월 8일에 고쳐짐 (1.003에서는 껐다 켜면 풀리는 정도)                                         | 핵심 4       |
+| "Power Play"에서 사진을 못 찍거나 화이트보드를 못 뒤집음   | 12월 8일에 고쳐짐                                                                 | 12월 8일     |
+| "The Cartel Heist"에서 죽으면 폭발물 가방이 사라짐    | 12월 8일에 고쳐짐                                                                 | 12월 8일     |
+| 자동 저장이 제대로 안 됨                          | 11월 23일에 고침, 11월 30일에 "자동 저장할 수 없음" 경고 오류 고침, 12월 8일에 다시 개선                 | 핵심 13      |
+| 수배가 이상하게 붙거나 안 바뀜                       | 11월 30일에 고쳐짐, 12월 8일에 한 번 더                                                 | 경찰 2       |
+| 챕터 3 "Missing Tourists" 끝나고 캐릭터 교대가 안 됨 | 11월 30일에 고쳐짐                                                                | 핵심 5       |
+| 스토리 미션이 안 뜨거나 진행이 막힘                    | 11월 30일에 상당수 고쳐짐                                                            | 핵심 1, 3    |
+| "It's a Date" 표시가 지도에서 사라짐              | 11월 30일에 고쳐짐                                                                | 핵심 6       |
+| 챕터 2에서 시간이 안 흐름                         | 11월 30일에 고쳐짐                                                                | 핵심 9       |
+| 게임이 튕김                                  | 11월 30일에 상당수 고쳐짐                                                            | 핵심 11      |
+| 검은 화면에서 멈춤                              | 11월 30일에 고쳐짐                                                                | 핵심 10      |
+| 날씨가 안 바뀌거나 너무 빨리 바뀜                     | 11월 30일에 고쳐짐                                                                | 핵심 8       |
+| 벅미(BuckMe) 이자가 안 들어옴                    | 11월 30일에 고쳐짐                                                                | 핵심 20      |
+| 옷장에서 산 옷이 사라짐                           | 11월 30일에 고쳐짐                                                                | 상점 6       |
+| 휴대폰 앱이 전부 "사용 불가"                       | 11월 30일에 고쳐짐                                                                | 화면 5       |
+| 스턴트 점프를 다 했는데 보상이 없음                    | 11월 30일에 고쳐짐                                                                | 게임플레이 1    |
+| PS5 화면이 흐려짐 (다운그레이드?)                   | 공식 언급 없음. 아래 "PS5 화면이 흐려졌다면" 참고                                             | 그래픽 15, 17 |
+| 새 스토리 / 새 콘텐츠                           | 없음                                                                          | 없음         |
 
 
 ## 업데이트 기록
@@ -97,7 +116,29 @@ PS5 버전 번호는 매체 보도 기준입니다. Xbox 버전 번호는 매체
 
 ## 다음 업데이트는?
 
-지금까지 11월 23일, 11월 30일, 12월 8일로 일주일 남짓마다 나왔습니다. 12월 9일까지 Rockstar가 다음 날짜를 밝힌 적은 없습니다.
+지금까지 11월 23일, 11월 30일, 12월 8일로 일주일 남짓마다 나왔습니다. 12월 18일까지는 다음 패치가 없고, Rockstar가 다음 날짜를 밝힌 적도 없습니다.
+
+## 자주 묻는 질문
+
+### GTA6 돈복사 아직 되나요?
+
+가방을 내려놓았다 줍는 돈복사는 12월 8일 패치 뒤 안 된다는 테스트가 PS5와 Xbox에서 나왔습니다. 그 뒤 새 돈복사 방법 3가지가 보도됐습니다. 사다리 방법은 TheGamer가, 가방 건네기는 GamesRadar+와 GameRant 필자가 직접 해 보고 됐다고 썼고, 늪지 마약 벽돌은 유튜버 영상을 소개한 보도입니다.
+
+### GTA6 PS5에서 12월 8일 패치 뒤에도 가방 돈복사 되나요?
+
+가방을 내려놓았다 다시 줍는 원래 방법은 안 된다는 테스트가 나왔습니다. GamesRadar+가 PS5에서 12월 8일 패치(01.003.001)를 받은 뒤 해 본 결과이고, Insider Gaming도 Xbox에서 같은 결과를 썼습니다. 패치노트에는 이 내용이 없습니다. 그 뒤 보도된 사다리, 가방 건네기 방법은 원래 방법과 다른 변형입니다. 12월 18일까지 PS5 최신 버전은 그대로 01.003.001입니다.
+
+### GTA6 최신 패치 버전은?
+
+12월 18일 기준 PS5 01.003.001(12월 8일)입니다. Xbox는 1.0.3.1로 보도됐습니다.
+
+### 이미 불린 돈은 사라지나요?
+
+12월 18일까지 Rockstar 뉴스와이어와 고객지원 페이지에서 회수나 제재 발표는 찾지 못했습니다.
+
+### 업데이트가 안 깔렸다면?
+
+게임을 일시 중지해 둔 채로는 업데이트가 설치되지 않을 수 있습니다. 게임을 완전히 종료한 뒤 다시 시작하면 최신 버전으로 업데이트됩니다. PS5는 홈 화면에서 GTA 6를 하이라이트하고 옵션 버튼을 누른 뒤 "업데이트 확인하기"를 고르면 됩니다.
 
 ## PS5 화면이 흐려졌다면
 
@@ -292,8 +333,19 @@ Rockstar 패치노트의 분류와 순서를 따랐습니다. 항목마다 짧�
 
 ## 출처
 
+날짜는 각 매체 페이지에 적힌 날짜(매체가 있는 나라 기준)입니다.
+
+- TheGamer, [A New Unlimited Money Glitch Has Been Discovered In GTA 6](https://www.thegamer.com/a-new-unlimited-money-glitch-has-been-discovered-in-gta-6/) (12월 18일)
+- Power Up Gaming, [GTA 6 Players Discover Solo Stash Bag Money Glitch](https://powerupgaming.co.uk/2026/12/17/gta-6-players-discover-solo-stash-bag-money-glitch/) (12월 17일)
+- GameRant, [GTA 6 Players Have Found Yet Another Infinite Money Glitch](https://gamerant.com/gta-6-infinite-money-glitch/) (12월 15일)
+- GameRant, [Stash Bag Money Glitch in GTA 6 (Works After Patch)](https://gamerant.com/gta-6-stash-bag-money-glitch-after-patch-1003001/) (12월 12일)
+- GamesRadar+, [How to do the GTA 6 money glitch with stashes](https://www.gamesradar.com/games/grand-theft-auto/gta-6-money-glitch/) (12월 11일 갱신)
+- ComicBook, [GTA 6 Players Find New Money Glitch After Patch & It's Just As Good As Before](https://comicbook.com/gaming/feature/gta-6-players-find-new-money-glitch-after-patch-its-just-as-good-as-before/) (12월 10일)
+- Vice, [GTA 6 Money Glitch After Patch](https://www.vice.com/en/article/gta-6-money-glitch-after-patch/) (12월 9일)
+- GameRant, [GTA 6 Has a New Money Glitch Following the December 8 Patch](https://gamerant.com/gta-6-money-glitch-god-mode/) (12월 9일)
 - Rockstar Games 고객지원, [GTAVI Title Update 930.087.001 Notes](https://support.rockstargames.com/articles/2Xfk96a8GyQSMKFrogTzNL/gtavi-title-update-930-087-001-notes-ps5-xbox-series-x-or-s) (11월 30일, 12월 8일 칸 추가)
 - Rockstar Games 고객지원, [Grand Theft Auto VI Launch Updates](https://support.rockstargames.com/articles/sN5pEdFYZdlvijKXd6xpJ/grand-theft-auto-vi-launch-updates-ps5-xbox-series-x-or-s) (11월 23일)
+- Rockstar Games, [Newswire](https://www.rockstargames.com/newswire) (12월 18일 확인, GTA VI 최신 글은 12월 11일)
 - GamesRadar+, [It took 19 days, but Rockstar has finally killed GTA 6's stash bag money exploit](https://www.gamesradar.com/games/grand-theft-auto/it-took-19-days-but-rockstar-has-finally-killed-gta-6s-stash-bag-money-exploit/) (12월 8일)
 - Insider Gaming, [GTA 6 Money Glitch Quietly Patched By Rockstar Games, It Seems](https://insider-gaming.com/gta-6-glitch-quietly-patched-rockstar-games-seems/) (12월 8일)
 - Push Square, [GTA 6: Patch Notes - All Updates & Fixes](https://www.pushsquare.com/guides/gta-6-patch-notes)
@@ -306,5 +358,6 @@ Rockstar 패치노트의 분류와 순서를 따랐습니다. 항목마다 짧�
 - Dexerto, [GTA 6 players say simple PS5 settings trick fixes graphics downgrade](https://www.dexerto.com/gta/gta-6-players-say-simple-ps5-settings-trick-fixes-graphics-downgrade-after-first-patch-3431987/) (11월 29일)
 - Push Square, [GTA 6 PS5 Patch 1.003 Out Now](https://www.pushsquare.com/news/2026/11/gta-6-ps5-patch-1-003-out-now-get-all-the-details-here)
 - Red Bull, [GTA 6 updates and patch notes](https://www.redbull.com/in-en/gta-6-updates-patch-notes) (출시 전 업데이트)
+- PlayStation 고객지원, [PS5 콘솔 및 PS4 콘솔에서 업데이트를 확인하는 방법](https://www.playstation.com/ko-kr/support/hardware/playstation-system-software-application-version/)
 
 &nbsp;

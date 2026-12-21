@@ -14,13 +14,15 @@
 
 2026년 11월 30일, 맥에서 Orca 1.4.283으로 직접 해 본 내용이에요.
 
+12월 19일 추가: 공식 문서와 변경 기록을 다시 확인했어요. 1.4.310(12월 14일)부터 Telegram으로 봇을 부를 수 있고, 지금 공식 문서에는 Discord, Feishu/Lark, iMessage 연결도 있어요. WhatsApp은 아직 없어요. 연결 설명과 자주 묻는 질문을 이에 맞게 고쳤어요.
+
 ## 오르카 봇이란?
 
 Orca는 Claude Code, Codex 같은 코딩 에이전트를 여러 개 나란히 돌리는 앱이에요. Stably AI가 만들었어요.  
 오르카 봇은 그 안에 만드는 **AI 팀원**이에요. 봇마다 이름, 할 일, 메모리, 자동화가 있어요.
 
 봇은 내 컴퓨터에서 내 Claude Code나 Codex로 일해요.  
-일은 봇 채팅, 예약, Slack · GitHub · Linear에서 받을 수 있어요.
+일은 봇 채팅, 예약, Slack · GitHub · Linear에서 받을 수 있어요. 지금은 Telegram, Discord 같은 메신저에서도 받아요.
 
 ## 먼저 업데이트하세요 (1.4.265 이상)
 
@@ -123,7 +125,7 @@ Orca는 Claude Code, Codex 같은 코딩 에이전트를 여러 개 나란히 �
 - **봇이 다음 단계를 먼저 물어봐요.** 요약을 해 보고 나서 "매일 보내 드릴까요?"를 제안하는 식이에요.
 - **컴퓨터가 켜져 있어야 해요.** 봇은 자기가 사는 컴퓨터에서 돌아요. 맥 뚜껑을 닫으면 잠들어서 멈춰요.
 
-## Slack · GitHub · Linear 연결 (이번엔 안 해 봤어요)
+## Slack · GitHub · Linear · Telegram · Discord 연결 (이번엔 안 해 봤어요)
 
 이번에는 연결하지 않고 채팅으로만 받았어요. 연결은 봇 화면 위쪽 **커넥터** 탭에서 해요.  
 아래는 공식 문서 기준이에요.
@@ -136,7 +138,15 @@ Orca는 Claude Code, Codex 같은 코딩 에이전트를 여러 개 나란히 �
 | Linear | 이슈에 `@Orca 봇이름` 또는 라벨 `bot:봇이름` | 워크스페이스에 Orca 설치(관리자 한 번)                                                            |
 
 
-Slack, GitHub, Linear 연결은 Orca 로그인이 먼저 필요해요.  
+지금은 Telegram, Discord로도 부를 수 있어요. 이것도 공식 문서 기준이에요.
+
+**Telegram**: 1.4.310(12월 14일)부터 있어요. 커넥터에서 Telegram을 고르고, QR 코드를 찍어 Telegram에서 봇을 새로 만들거나 이미 있는 봇의 BotFather 토큰을 넣어요. 봇에게 DM을 보내거나 그룹에서 멘션하면 돼요. 내 컴퓨터에서 바로 연결돼서 Orca 로그인이 없어도 돼요.
+
+**Discord**: 채널에서 `@Orca` 또는 `@Orca 봇이름`으로 멘션하거나 DM을 보내요. 봇은 스레드로 답해요. 서버에 Orca 앱을 설치해야 해요.
+
+이 밖에 Feishu/Lark와 맥의 iMessage도 있어요. WhatsApp은 아직 없어요.
+
+Slack, Discord, GitHub, Linear 연결은 Orca 로그인이 먼저 필요해요. Telegram은 로그인 없이도 돼요.  
 요청이 왔는데 컴퓨터가 꺼져 있으면 최대 하루 기다렸다가 처리돼요.
 
 ## 누가 봇에게 시킬 수 있나
@@ -185,21 +195,34 @@ Hermes는 Orca와 따로 쓰는 AI 에이전트예요. 이 맥에 Hermes로 만�
 
 ### Q. 컴퓨터를 끄면 어떻게 돼요?
 
-봇도 멈춰요. Slack, GitHub, Linear 요청은 최대 하루 기다렸다가 컴퓨터가 켜지면 처리돼요.  
+봇도 멈춰요. Slack, Discord, GitHub, Linear 요청은 최대 하루 기다렸다가 컴퓨터가 켜지면 처리돼요.  
 늘 받게 하려면 Orca와 연결한 서버에서 봇을 돌리세요.
 
 ### Q. Telegram이나 WhatsApp으로도 부를 수 있나요?
 
-공식 문서 기준으로 부를 수 있는 곳은 봇 채팅, Slack, GitHub, Linear예요.  
-다른 봇 앱에서 옮겨 올 때도 Telegram, WhatsApp 연결은 따라오지 않는다고 적혀 있어요.
+Telegram은 돼요. 1.4.310(12월 14일)부터 커넥터에서 Telegram을 연결할 수 있어요. Orca에 로그인하지 않아도 연결돼요.  
+WhatsApp은 아직 안 돼요. 공식 문서 기준으로 지금 부를 수 있는 곳은 봇 채팅, Slack, Discord, GitHub, Linear, Telegram, Feishu/Lark, iMessage(맥)예요. 다른 봇 앱에서 옮겨 올 때도 WhatsApp 연결은 따라오지 않는다고 적혀 있어요.
+
+### Q. 오르카 봇을 Discord 서버에서 동료도 부르게 할 수 있나요?
+
+공식 문서 기준으로 돼요. 다만 세 가지가 필요해요.
+
+**1. Orca 로그인**: Discord는 Orca Cloud를 거쳐서, 로그인부터 해야 해요.
+
+**2. 서버에 Orca 앱 설치**: 커넥터 탭에서 Discord를 고르고, Link Discord로 내 Discord 계정을 이어요. 그다음 Add to Discord로 서버에 Orca 앱을 넣어요. 서버 관리자가 아니면 일회용 초대 링크를 관리자에게 보내면 돼요.
+
+**3. Who can ask에 추가**: 기본은 나만 부를 수 있어요. 커넥터 카드의 Who can ask에 동료나 Discord 역할을 넣어요. 승인은 계속 나만 할 수 있어요.
+
+동료는 채널에서 `@Orca 봇이름`으로 불러요. 동료의 요청도 내 컴퓨터에서, 내 권한으로 돌아요. 그래서 권한을 낮춰 두는 게 좋아요.
 
 ## 출처
 
-- [Orca 공식 문서 — Bots quickstart](https://www.onorca.dev/docs/bots)
-- [Orca 공식 문서 — Bot connectors](https://www.onorca.dev/docs/bots/connectors)
-- [Orca 공식 문서 — Bot security](https://www.onorca.dev/docs/bots/security)
-- [Orca 공식 문서 — Import a bot](https://www.onorca.dev/docs/bots/import)
-- [Orca 변경 기록(Changelog)](https://www.onorca.dev/changelog)
+- [Orca 공식 문서 — Bots quickstart](https://orca.dev/docs/bots)
+- [Orca 공식 문서 — Bot connectors](https://orca.dev/docs/bots/connectors)
+- [Orca 공식 문서 — Bot security](https://orca.dev/docs/bots/security)
+- [Orca 공식 문서 — Import a bot](https://orca.dev/docs/bots/import)
+- [Orca 변경 기록(Changelog)](https://orca.dev/changelog)
+- [Orca 변경 기록 — 1.4.310 Telegram 연결(2026년 12월 14일)](https://orca.dev/changelog/1-4-310)
 - [Orca GitHub 저장소 (MIT)](https://github.com/stablyai/orca)
 
 &nbsp;

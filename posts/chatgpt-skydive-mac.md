@@ -6,10 +6,12 @@
 
 > **화장실이 급하다면..!**
 >
-> 1. Skydive(스카이다이브)는 OpenAI가 12월 15일 새벽(한국 시간) 낸 맥용 ChatGPT 새 기능이다. 말하거나 글로 쓰면 AI가 내 맥 화면을 보고 직접 클릭하고 타이핑한다.
-> 2. 기존 ChatGPT 컴퓨터 사용 기능보다 10배 넘게 빠르다고 한다. 스크린샷을 한 장씩 찍는 대신 화면을 실시간 영상으로 본다.
-> 3. 한국에서는 Pro 요금제(Pro 100, Pro 200, Pro 500)면 쓸 수 있다. 맥 ChatGPT 앱에서만 되고, 윈도우는 아직이다.
-> 4. 맥 ChatGPT 앱을 최신 버전으로 올리고 사이드바 맨 아래 Skydive를 누르면 된다. 기본 단축키는 Control + Space다.
+> 1. Skydive(스카이다이브)는 OpenAI가 12월 15일 새벽(한국 시간) 낸 ChatGPT 새 기능이다. 12월 18일부터 Plus 요금제도 1월 2일(미국 시간)까지 일주일에 1시간 무료로 써 볼 수 있고, 윈도우 앱에서도 된다.
+> 2. 말하거나 글로 쓰면 AI가 내 화면을 보고 직접 클릭하고 타이핑한다. 기존 ChatGPT 컴퓨터 사용 기능보다 10배 넘게 빠르다고 한다. 스크린샷을 한 장씩 찍는 대신 화면을 실시간 영상으로 본다.
+> 3. 한국에서 계속 쓰려면 Pro 요금제(Pro 100, Pro 200, Pro 500)가 있어야 한다. Plus 무료 1시간은 연말 프로모션이라 2027년 1월 2일 오전 10시(미국 태평양 시간, 한국 시간 1월 3일 새벽 3시)에 끝난다.
+> 4. 맥(macOS 26 이상)이나 윈도우 ChatGPT 앱을 최신 버전으로 올리고 사이드바 맨 아래 Skydive를 누르면 된다. 맥 기본 단축키는 Control + Space다.
+>
+> **12월 19일 추가:** Plus 무료 프로모션, 윈도우 지원, 맥 macOS 26 조건을 OpenAI 도움말 최신판으로 다시 확인해 반영했다.
 
 ---
 
@@ -17,7 +19,27 @@
 
 ---
 
-12월 15일 새벽 4시(한국 시간), OpenAI가 30분 전에 알리고 기습 발표 방송을 열었다. 방송 제목은 "Use your computer at the speed of thought", 생각하는 속도로 컴퓨터를 쓰라는 뜻이다. 그날 나온 게 맥용 ChatGPT 앱의 새 기능 Skydive다.
+12월 15일 새벽 4시(한국 시간), OpenAI가 30분 전에 알리고 기습 발표 방송을 열었다. 방송 제목은 "Use your computer at the speed of thought", 생각하는 속도로 컴퓨터를 쓰라는 뜻이다. 그날 나온 게 맥용 ChatGPT 앱의 새 기능 Skydive다. 12월 18일에는 윈도우용 ChatGPT 앱에도 들어왔고, Plus 사용자도 연말 동안 일주일에 1시간씩 무료로 써 볼 수 있게 됐다.
+
+## Plus도 Skydive를 무료로 쓸 수 있나?
+
+된다. 다만 연말 프로모션이라 기간이 정해져 있다. OpenAI 도움말(12월 19일 확인) 기준으로 정리하면 이렇다.
+
+
+| 항목       | 내용                                                                       |
+| -------- | ------------------------------------------------------------------------ |
+| 대상       | ChatGPT Plus (유럽경제지역, 영국, 스위스 제외라 한국은 된다), ChatGPT Business의 Standard 좌석 |
+| 쓸 수 있는 양 | 일주일에 최대 1시간, Default 속도                                                  |
+| 끝나는 때    | 2027년 1월 2일 오전 10시 (미국 태평양 시간), 한국 시간 1월 3일 새벽 3시                        |
+| 신청       | 필요 없다. 대상이면 자동으로 열린다                                                     |
+| 기기       | 맥(macOS 26 이상)과 윈도우 ChatGPT 데스크톱 앱                                       |
+
+
+- 1시간은 처음 Skydive를 쓴 날부터 7일마다 다시 생긴다. 도움말 예시로는 12월 24일에 처음 쓰면 12월 31일에 1시간이 다시 생긴다. 끝나기 7일 안에 처음 쓰면 두 번째 1시간은 없다.
+- 무료 1시간은 Codex 사용 한도와 따로 센다. Codex를 쓰는 양이 줄지 않는다.
+- 1시간을 다 쓰면 "Out of usage"가 뜬다. 다음 주를 기다리거나 Pro로 올려야 한다.
+- 프로모션이 끝나면 남은 시간이 있어도 못 쓴다. 계속 쓰려면 Plus에서 Pro로 올리고, Business는 관리자에게 Premium 좌석을 요청한다.
+- 순차적으로 열리는 중이라 조건이 맞아도 아직 안 보일 수 있다.
 
 ## Skydive가 뭐냐면
 
@@ -29,20 +51,29 @@ Skydive는 말을 행동으로 바꿔 주는 컴퓨터 사용 방식이다. 하�
 
 ## 어디서 켜나?
 
-맥 ChatGPT 앱 사이드바 맨 아래, 프로필 오른쪽에 새로 생긴 Skydive를 누르면 된다.
+맥이나 윈도우 ChatGPT 앱 사이드바 맨 아래, 프로필 옆에 새로 생긴 Skydive를 누르면 된다. 맥은 macOS 26 이상이어야 한다.
 
-1. 맥 ChatGPT 앱을 최신 버전으로 업데이트한다.
+### 맥에서
+
+1. 맥 ChatGPT 앱을 최신 버전으로 업데이트한다. 앱 메뉴의 Check for Updates로 확인한다.
 2. 사이드바 맨 아래 Skydive를 누른다.
 3. 설정 중에 화면 기록을 허용한다. 클릭과 타이핑은 따로 허락해야 해서, 시스템 설정의 손쉬운 사용(Accessibility) 목록에서 Skydive 스위치를 켠다. 말로 시키려면 마이크도 허용한다.
 4. 다른 데 안 쓰는 단축키를 고른다. 기본은 Control + Space다.
 
 열면 화면 위쪽 가운데에 Skydive 창이 뜬다. 양쪽 위 모서리로 옮길 수 있고, Command + D로 음성과 타이핑을 오간다.
 
-멈추고 싶으면 Stop을 누르거나 Esc를 1초 안에 두 번 누른다. 마우스를 움직이거나 타이핑해도 멈추지만, 일부 동작은 계속될 수 있다고 도움말에 적혀 있다.
-
 맥에서 Control + Space는 원래 입력 소스를 바꾸는 기본 단축키다. 이걸로 한영을 바꾸고 있다면 설정 중에 다른 단축키를 고르는 게 낫다. 나중에 바꾸려면 ChatGPT 앱의 설정 > 키보드 단축키로 가면 된다.
 
-사이드바에 Skydive가 안 보이면 앱이 최신인지, Pro 계정으로 로그인했는지 확인한다. 그래도 없으면 아직 내 계정까지 순서가 안 온 것이다.
+### 윈도우에서
+
+1. 윈도우 ChatGPT 앱을 최신 버전으로 업데이트한다. Microsoft Store에서 깔았다면 업데이트도 스토어에서 한다.
+2. 사이드바 맨 아래 Skydive를 누르고 설정 안내를 따른다.
+3. 글로 시켜도 되고, 말로 시키려면 마이크를 허용한다.
+4. 나중에 설정을 바꾸려면 작업 표시줄의 Skydive 메뉴에서 Settings를 연다.
+
+멈추고 싶으면 Stop을 누른다. 맥에서는 Esc를 1초 안에 두 번 눌러도 된다. 마우스를 움직이거나 타이핑해도 멈추지만, 일부 동작은 계속될 수 있다고 도움말에 적혀 있다.
+
+사이드바에 Skydive가 안 보이면 앱을 최신으로 올리고, 이미 최신이어도 앱을 완전히 껐다가 다시 연다. 계정이나 워크스페이스가 여럿이면 Pro나 Plus 프로모션이 있는 쪽으로 바꾼다. 그래도 없으면 순차적으로 여는 중이라 아직 내 계정 차례가 아닐 수 있다.
 
 ## 왜 10배나 빠를까?
 
@@ -64,9 +95,9 @@ OpenAI가 밝힌 숫자는 이렇다.
 
 ## 요금제별로 얼마나 쓸 수 있나?
 
-Skydive는 따로 한도가 없다. ChatGPT와 Codex의 사용 한도를 같이 쓴다. 입력을 시작하거나 듣기 시작하면 바로 한도가 줄고, 말하지 않아도 듣고 있는 동안은 계속 줄어든다.
+Pro와 Business Premium은 Skydive 한도가 따로 없다. ChatGPT와 Codex의 사용 한도를 같이 쓴다. 입력을 시작하거나 듣기 시작하면 바로 한도가 줄고, 말하지 않아도 듣고 있는 동안은 계속 줄어든다. Plus 프로모션의 1시간은 이 한도와 따로다.
 
-한도를 전부 Skydive에만 썼을 때 일주일 동안 쓸 수 있는 시간은 이렇다.
+출간 때(12월 15일) 공식 문서 기준으로, 한도를 전부 Skydive에만 썼을 때 일주일 동안 쓸 수 있는 시간은 이랬다. 12월 19일 다시 보니 지금 도움말에는 이 시간표가 빠져 있다.
 
 
 | 요금제               | 일주일에  |
@@ -80,6 +111,8 @@ Skydive는 따로 한도가 없다. ChatGPT와 Codex의 사용 한도를 같이 
 
 모두 Default 속도로 시작하고, 더 빠른 Fastest는 Pro 500에서만 고를 수 있다. 5시간 한도나 주간 한도의 절반을 넘기면 Skydive가 하던 일을 멈추고 계속할지 묻는다.
 
+한도를 다 쓰면 사 둔 크레딧으로 이어 쓸 수 있다. 초 단위로 빠지고, Default 속도는 1분에 50크레딧, Fastest는 1분에 500크레딧이다.
+
 Codex를 많이 쓰는 개발자라면 같은 주머니에서 빠져나가니 계산해 두는 게 좋다.
 
 ## 내 화면은 저장되나?
@@ -90,9 +123,9 @@ OpenAI는 Skydive 앱의 화면 영상과 마이크 소리를 저장하지 않�
 
 ## 아직 안 되는 것
 
-- 윈도우는 아직이다. OpenAI는 곧 지원하겠다고 했다.
-- 유럽경제지역(EEA), 영국, 스위스의 Pro 사용자는 아직이다. Business Premium 좌석은 이 지역에서도 된다.
-- 대상은 Pro 100, Pro 200, Pro 500과 Business Premium이다. Plus는 대상에 없다.
+- 유럽경제지역(EEA), 영국, 스위스의 Pro 사용자는 아직이다. Plus 프로모션도 이 지역은 빠진다. Business Premium 좌석은 이 지역에서도 된다.
+- Plus는 정식 대상이 아니다. 1월 2일(미국 시간)까지 프로모션으로 일주일에 1시간만 써 볼 수 있다. 무료 요금제는 프로모션 대상에도 없다.
+- 맥은 macOS 26보다 낮으면 안 된다.
 - 순서대로 열리는 중이라, 조건이 맞아도 아직 안 보일 수 있다.
 
 ## 내 생각
@@ -103,15 +136,19 @@ OpenAI는 Skydive 앱의 화면 영상과 마이크 소리를 저장하지 않�
 
 ### Q. Skydive 한국에서 쓸 수 있나요?
 
-쓸 수 있다. Pro 요금제는 유럽경제지역, 영국, 스위스만 빼고 열렸다. 한국에서는 맥 ChatGPT 앱과 Pro 100, Pro 200, Pro 500 요금제가 있으면 된다.
+쓸 수 있다. Pro 요금제는 유럽경제지역, 영국, 스위스만 빼고 열렸다. 한국에서는 맥(macOS 26 이상)이나 윈도우 ChatGPT 앱과 Pro 100, Pro 200, Pro 500 요금제가 있으면 된다. Plus는 1월 2일(미국 시간)까지 일주일에 1시간 무료로 써 볼 수 있다.
 
 ### Q. 무료나 Plus에서도 되나요?
 
-안 된다. 대상은 Pro 100, Pro 200, Pro 500과 ChatGPT Business의 Premium 좌석이다.
+Plus는 기간 한정으로 된다. 2027년 1월 2일 오전 10시(미국 태평양 시간)까지 일주일에 최대 1시간, Default 속도로 무료다. 무료 요금제는 안 된다. 프로모션이 끝나면 Pro 100, Pro 200, Pro 500이나 ChatGPT Business의 Premium 좌석이 있어야 한다.
+
+### Q. 한국에서 Plus 요금제로 윈도우에서 스카이다이브 쓸 수 있나요?
+
+1월 2일(미국 시간)까지는 된다. 한국은 프로모션에서 빠지는 지역(유럽경제지역, 영국, 스위스)이 아니고, 12월 18일부터 윈도우 ChatGPT 앱에서도 Skydive가 된다. 일주일에 최대 1시간, Default 속도다. 순차적으로 열리는 중이라 아직 안 보일 수 있다.
 
 ### Q. 윈도우에서 되나요?
 
-아직 안 된다. 지금은 맥 ChatGPT 앱만 되고, 윈도우는 곧 지원할 예정이다.
+된다. 12월 18일부터 윈도우용 ChatGPT 데스크톱 앱에서도 Skydive를 쓸 수 있다. 사이드바 맨 아래 Skydive를 누르고 안내를 따르면 된다. Microsoft Store에서 깔았다면 업데이트도 스토어에서 한다.
 
 ### Q. 내 화면이 녹화돼서 저장되나요?
 
@@ -119,12 +156,14 @@ OpenAI는 Skydive 앱의 화면 영상과 소리를 저장하지 않고 학습�
 
 ### Q. 사이드바에 Skydive가 안 보여요.
 
-맥 ChatGPT 앱을 최신 버전으로 올리고 Pro 계정으로 로그인했는지 확인한다. 그래도 없으면 순서가 아직 안 온 것이다.
+ChatGPT 앱을 최신 버전으로 올리고, 앱을 완전히 껐다가 다시 연다. 계정이나 워크스페이스가 여럿이면 Pro나 Plus 프로모션이 있는 쪽으로 바꾼다. 맥은 macOS 26 이상인지도 본다. 그래도 없으면 순차적으로 여는 중이라 아직 차례가 안 온 것일 수 있다.
 
 ## 출처
 
-- [Meet Skydive (OpenAI 공식 발표, 12월 14일 미국 시간)](https://openai.com/index/meet-skydive/)
-- [Using Skydive on your Mac (OpenAI 도움말)](https://help.openai.com/articles/20001745)
+- [Meet Skydive (OpenAI 공식 발표, 12월 14일 미국 시간, 12월 18일 윈도우 업데이트)](https://openai.com/index/meet-skydive/)
+- [Using Skydive on Mac and Windows (OpenAI 도움말)](https://help.openai.com/en/articles/20001745-using-skydive-on-mac-and-windows)
+- [Skydive holiday promo (OpenAI 도움말, Plus 무료 프로모션)](https://help.openai.com/en/articles/20001753-skydive-holiday-promo)
+- [ChatGPT rate card for Plus, Pro, and Business (OpenAI 도움말, 크레딧)](https://help.openai.com/en/articles/12642688-chatgpt-rate-card-for-plus-pro-and-business)
 - [GPT-6.1 Terra 시스템 카드 Skydive 부록](https://deploymentsafety.openai.com/gpt-6-1-terra/skydive)
 - [Threads @tk_mafiaboy 발표 직전 글 (12월 15일)](https://www.threads.com/@tk_mafiaboy/post/Dg8GooyksqB)
 - [Threads @always.lynnpapa_pavy 출시 정리 글 (12월 15일)](https://www.threads.com/@always.lynnpapa_pavy/post/Dg8hmMWk42s)

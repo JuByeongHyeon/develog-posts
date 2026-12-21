@@ -4,12 +4,14 @@
 >
 > https://develog.develrocket.com/@wnqudgus1234/opensky-skydive-free
 
-챗GPT 스카이다이브(Skydive)는 아직 윈도우에서 안 되고, 맥 앱의 유료 요금제로만 쓸 수 있습니다. 무료 대안 Opensky는 윈도우, 맥, 리눅스에서 말이나 글로 시키면 AI가 화면을 보고 대신 클릭하는 오픈소스 앱입니다. 차이와 설치, 한국어 사용법, 주의할 점을 담았습니다.
+챗GPT 스카이다이브(Skydive)는 12월 18일부터 윈도우에서도 되지만, 계속 쓰려면 유료 Pro 요금제가 필요하고 Plus는 2027년 1월 2일(미국 시간)까지 일주일에 1시간만 무료입니다. 무료 대안 Opensky는 윈도우, 맥, 리눅스에서 말이나 글로 시키면 AI가 화면을 보고 대신 클릭하는 오픈소스 앱입니다. 차이와 설치, 한국어 사용법, 주의할 점을 담았습니다.
+
+12월 19일 추가: 스카이다이브가 12월 18일부터 윈도우 ChatGPT 앱에서도 되고, Plus 요금제도 2027년 1월 2일(미국 시간)까지 일주일에 1시간 무료로 써 볼 수 있게 돼 스카이다이브 쪽 설명을 OpenAI 도움말 기준으로 고쳤습니다.
 
 12월 17일 추가: 리눅스에서 Opensky 0.8.0을 직접 켜 보고, 메뉴 이름과 작업 승인 설명을 실제 화면에 맞게 고쳤습니다. 직접 찍은 화면 6장도 넣었습니다.
 
 > **요약**
-> 스카이다이브는 12월 14일 나온 ChatGPT 맥 앱 기능입니다. ChatGPT Pro나 Business Premium이 있어야 합니다.
+> 스카이다이브는 12월 14일 나온 ChatGPT 데스크톱 앱 기능입니다. 맥에 이어 12월 18일부터 윈도우에서도 됩니다. ChatGPT Pro나 Business Premium이 있어야 하고, Plus는 2027년 1월 2일(미국 시간)까지 일주일에 1시간만 무료입니다.
 > Opensky는 OpenAI와 관계없는 개인 개발자의 무료 오픈소스 앱입니다. 스카이다이브 발표 당일 GitHub에 올라왔고, 윈도우에서도 됩니다.
 > 설치한 뒤 Ctrl + Space로 입력창을 열고 말하거나 쓰면 됩니다.
 > 연결할 AI는 ChatGPT, 제미나이 등에서 고릅니다. 인터넷 없이 PC에서 돌리는 무료 AI(Ollama)도 됩니다.
@@ -27,29 +29,29 @@ OpenAI가 12월 14일(한국 시간 15일 새벽) 공개한 ChatGPT 데스크톱
 OpenAI는 ChatGPT가 예전에 PC를 대신 다루던 방식보다 10배 넘게 빠르다고 소개했습니다. 작업 중에 마우스를 움직이면 바로 사람이 조작을 넘겨받습니다. 멈추려면 Esc를 두 번 누릅니다.
 
 
-| 항목    | 내용                                                            |
-| ----- | ------------------------------------------------------------- |
-| 앱     | ChatGPT 맥 데스크톱 앱, macOS 26 이상                                 |
-| 요금제   | ChatGPT Pro(유럽 경제 지역, 영국, 스위스 제외) 또는 Business Premium         |
-| 윈도우   | "곧" 지원한다고만 했고 날짜는 없음                                          |
-| 사용 시간 | 기존 ChatGPT / Codex 사용 한도에서 빠짐. 한도를 모두 쓰면 Pro 100 기준 한 주 약 5시간 |
+| 항목    | 내용                                                                                                                        |
+| ----- | ------------------------------------------------------------------------------------------------------------------------- |
+| 앱     | ChatGPT 맥(macOS 26 이상), 윈도우(12월 18일부터) 데스크톱 앱                                                                             |
+| 요금제   | ChatGPT Pro(유럽 경제 지역, 영국, 스위스 제외) 또는 Business Premium. Plus와 Business Standard 좌석은 2027년 1월 2일(미국 시간)까지 일주일에 1시간 무료(프로모션) |
+| 윈도우   | 12월 18일부터 됨                                                                                                               |
+| 사용 시간 | 기존 ChatGPT / Codex 사용 한도에서 빠짐. 한도를 모두 쓰면 Pro 100 기준 한 주 약 5시간                                                             |
 
 
-그래서 윈도우를 쓰거나, Pro나 Business Premium 요금제가 없으면 지금은 쓸 수 없습니다.
+그래서 Pro나 Business Premium 요금제가 없으면 Plus 프로모션으로 일주일에 1시간만 써 볼 수 있고, 프로모션은 2027년 1월 2일 오전 10시(미국 태평양 시간, 한국 시간 1월 3일 새벽 3시)에 끝납니다.
 
-스카이다이브를 켜는 곳, 한국에서 되는 요금제, 요금제별 사용 시간은 앞서 쓴 글 [챗GPT Skydive 사용법, 말하면 맥을 10배 빨리 조작한다](https://develog.develrocket.com/@wnqudgus1234/chatgpt-skydive-mac)에 정리해 두었습니다.
+스카이다이브를 켜는 곳, Plus 무료 조건, 한국에서 되는 요금제, 요금제별 사용 시간은 앞서 쓴 글 [챗GPT Skydive 사용법, 말하면 맥을 10배 빨리 조작한다](https://develog.develrocket.com/@wnqudgus1234/chatgpt-skydive-mac)에 정리해 두었습니다.
 
 ## Opensky는 뭐가 다른가요
 
 Opensky는 개발자 Saad Kamal이 GitHub에 공개한 오픈소스 앱입니다. 스카이다이브 발표 당일(미국 시간 12월 14일) 올라왔고, 이틀 남짓 만에 GitHub 별(관심 표시) 3,200개를 넘겼습니다(12월 17일 기준). OpenAI와는 관계없는 독립 프로젝트이고, 항공기 추적 서비스 OpenSky Network와도 다른 앱입니다.
 
 
-|         | 스카이다이브                               | Opensky                    |
-| ------- | ------------------------------------ | -------------------------- |
-| 운영체제    | 맥(macOS 26 이상)                       | 윈도우, 맥(Apple Silicon), 리눅스 |
-| 비용      | Pro 또는 Business Premium 요금제 필요       | 앱은 무료(오픈소스)                |
-| 연결하는 AI | ChatGPT                              | ChatGPT, 제미나이 등에서 고름       |
-| 인터넷 없이  | 클라우드에서 처리(화면 영상과 음성을 OpenAI로 실시간 전송) | 가능(AI를 PC에 내려받아 쓸 때)       |
+|         | 스카이다이브                                                    | Opensky                    |
+| ------- | --------------------------------------------------------- | -------------------------- |
+| 운영체제    | 맥(macOS 26 이상), 윈도우(12월 18일부터)                            | 윈도우, 맥(Apple Silicon), 리눅스 |
+| 비용      | Pro 또는 Business Premium 요금제 필요(Plus는 1월 2일까지 일주일에 1시간 무료) | 앱은 무료(오픈소스)                |
+| 연결하는 AI | ChatGPT                                                   | ChatGPT, 제미나이 등에서 고름       |
+| 인터넷 없이  | 클라우드에서 처리(화면 영상과 음성을 OpenAI로 실시간 전송)                      | 가능(AI를 PC에 내려받아 쓸 때)       |
 
 
 앱은 무료입니다. 다만 연결하는 AI에 따라 돈이 들 수 있습니다. ChatGPT는 쓰던 요금제 사용량 안에서 쓰고, 제미나이나 OpenRouter는 쓴 만큼 냅니다.
@@ -181,10 +183,10 @@ AI가 요청을 잘못 알아듣거나, 웹페이지에 숨은 악성 지시를 
 ## 자주 묻는 것
 
 **스카이다이브, 윈도우에서 되나요?**
-12월 17일 기준 아직 맥만 됩니다. OpenAI는 윈도우를 "곧" 지원한다고만 했습니다. 윈도우에서 비슷하게 쓰려면 Opensky 같은 대안을 써야 합니다.
+됩니다. 12월 18일부터 윈도우 ChatGPT 앱에서도 스카이다이브를 쓸 수 있습니다. 다만 Pro나 Business Premium 요금제가 필요하고, Plus는 2027년 1월 2일(미국 시간)까지 일주일에 1시간만 무료입니다. 요금제 없이 윈도우에서 비슷하게 쓰려면 Opensky 같은 대안을 쓰면 됩니다.
 
 **스카이다이브 무료인가요? 어떤 요금제가 필요한가요?**
-무료가 아닙니다. ChatGPT Pro나 Business Premium이 필요합니다. Opensky는 앱이 무료이고, 연결하는 AI 요금만 따로 나옵니다. PC에서 돌리는 Ollama를 연결하면 AI 사용료도 들지 않습니다.
+정식으로는 무료가 아닙니다. ChatGPT Pro나 Business Premium이 필요합니다. 다만 Plus 요금제는 2027년 1월 2일(미국 시간)까지 일주일에 1시간 무료로 써 볼 수 있고, 무료 요금제는 대상이 아닙니다. Opensky는 앱이 무료이고, 연결하는 AI 요금만 따로 나옵니다. PC에서 돌리는 Ollama를 연결하면 AI 사용료도 들지 않습니다.
 
 **윈도우에서 무료로, 한국어로 스카이다이브처럼 쓸 방법이 있나요?**
 Opensky를 윈도우에 설치하고 언어를 한국어로 두면 됩니다. 앱은 무료이고, PC에서 돌리는 Ollama를 연결하면 AI 사용료도 없습니다. 다만 PC 사양에 따라 느릴 수 있고, 복잡한 요청은 클라우드 AI보다 서툴 수 있습니다.
@@ -197,7 +199,8 @@ Opensky를 윈도우에 설치하고 언어를 한국어로 두면 됩니다. �
 
 ## 출처
 
-- OpenAI, Meet Skydive(2026년 12월 14일): [https://openai.com/index/meet-skydive/](https://openai.com/index/meet-skydive/)
+- OpenAI, Meet Skydive(2026년 12월 14일, 12월 18일 윈도우 업데이트): [https://openai.com/index/meet-skydive/](https://openai.com/index/meet-skydive/)
+- OpenAI 도움말, Skydive holiday promo(Plus 무료 프로모션): [https://help.openai.com/en/articles/20001753-skydive-holiday-promo](https://help.openai.com/en/articles/20001753-skydive-holiday-promo)
 - ChatGPT 도움말, Skydive: [https://learn.chatgpt.com/docs/features/skydive](https://learn.chatgpt.com/docs/features/skydive)
 - Opensky GitHub 저장소: [https://github.com/saadkamal/opensky](https://github.com/saadkamal/opensky)
 - Opensky 한국어 안내: [https://github.com/saadkamal/opensky/blob/main/docs/languages/ko.md](https://github.com/saadkamal/opensky/blob/main/docs/languages/ko.md)

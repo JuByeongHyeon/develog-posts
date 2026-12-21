@@ -37,6 +37,8 @@ Claude Duet은 10월 21일 리서치 프리뷰로 처음 나왔다. 그때는 �
 
 쓸 수 있는지는 유료 요금제가 결제되는 나라로 정해진다.
 
+12월 19일 추가: 공식 지원 문서를 다시 확인했다. Team 요금제는 조직 소유자가 따로 고르지 않으면 12월 17일에 자동으로 켜지게 돼 있었다. 지원 국가 153곳에 한국이 들어 있는 건 그대로다.
+
 ## 1. Claude 사이드바 "더 보기" 안에 있다
 
 Claude Duet은 Claude 앱 안의 기능이 아니라 따로 된 앱이다. Claude 사이드바 기본 목록에는 없었다. 왼쪽 사이드바 아래 "더 보기"를 눌러야 "Claude Duet"이 나온다. 옆에는 바깥으로 나가는 화살표가 붙어 있다.
@@ -98,7 +100,7 @@ Claude Duet도 다 알아서 하지는 않는다. 메시지나 이메일 보내�
 
 ## 요금과 사용 한도
 
-Claude Duet은 Pro, Max, Ultra, Team 요금제에 추가 요금 없이 들어 있다. 무료 플랜에서는 쓸 수 없다. Enterprise는 비공개 베타를 영업팀에 따로 요청해야 한다. Team 요금제는 12월 17일에 자동으로 켜진다. 그 전에 조직 소유자가 미리 켜거나 계속 꺼 둘 수 있다.
+Claude Duet은 Pro, Max, Ultra, Team 요금제에 추가 요금 없이 들어 있다. 무료 플랜에서는 쓸 수 없다. Enterprise는 비공개 베타를 영업팀에 따로 요청해야 한다. Team 요금제는 조직 소유자가 따로 고르지 않으면 12월 17일에 자동으로 켜지게 돼 있었다. 소유자가 "비활성화 유지"를 골랐거나, 네트워크 송출을 꺼 두었거나 신뢰할 수 있는 기기를 켠 조직은 자동으로 켜지지 않는다. 소유자는 설정에서 언제든 켜고 끌 수 있다.
 
 대신 Claude의 다른 기능과 사용 한도를 같이 쓴다. 매일 아침 브리핑이나 중간 확인 같은 백그라운드 일은 주간 한도에만 잡힌다. 한도를 다 쓰면 아침 브리핑과 확인은 한도가 다시 찰 때까지 멈춘다. 예약 작업 같은 다른 일은 사용 크레딧을 켜 둬야 계속 돈다.
 
@@ -150,6 +152,10 @@ Claude Pro, Max, Ultra를 이미 쓰고 있으면 Claude Duet은 돈을 더 안 
 
 쓸 수 있다. 12월 11일 기준 공식 지원 문서의 지원 국가 153곳에 한국이 들어 있다. 한국에서 결제한 Pro, Max, Ultra, Team 요금제면 된다. 12월 11일 아침 한국에서 쓰는 Claude 유료 계정으로 바로 들어가졌다.
 
+### Q. 한국에서 Claude Team 요금제로 Claude Duet 쓸 수 있나요?
+
+쓸 수 있다. 한국은 지원 국가라서 한국에서 결제한 Team 요금제면 된다. 다만 조직에서 Claude Duet이 켜져 있어야 한다. 공식 지원 문서에는 조직 소유자가 따로 고르지 않으면 12월 17일에 켜진다고 나와 있다. 소유자가 "비활성화 유지"를 골랐거나, 네트워크 송출을 꺼 두었거나 신뢰할 수 있는 기기를 켠 조직은 자동으로 켜지지 않는다. 안 보이면 조직 소유자에게 켜 달라고 하면 된다. 소유자는 조직 설정 > 제품 > Claude Duet에서 바꿀 수 있다. Team Standard 좌석은 모델을 고를 수 없고 Claude Opus 5.5로 돈다.
+
 ### Q. Claude Duet 한국 출시일은 언제인가요?
 
 한국만 따로 발표한 날은 없다. 12월 10일(미국 시간) 대기자 명단이 없어지고 150개 넘는 나라로 넓어졌다.
@@ -172,11 +178,12 @@ Claude Pro, Max, Ultra를 이미 쓰고 있으면 Claude Duet은 돈을 더 안 
 
 ## 출처
 
-- [Claude Duet 소개 (한국어, 10월 21일 출시 당시 내용)](https://claude.com/ko/resources/articles/claude-duet)
+- [Claude Duet 소개 (한국어, 12월 10일 업데이트 포함)](https://claude.com/ko/resources/articles/claude-duet)
 - [Introducing Claude Duet (12월 10일 업데이트 포함)](https://claude.com/resources/articles/claude-duet)
 - [Work has a new rhythm with Claude Duet (대기자 명단 해제 발표, 12월 10일)](https://claude.com/resources/articles/claude-duet-waitlist-lifted)
 - [Get started with Claude Duet (공식 지원 문서)](https://support.claude.com/en/articles/17631495-get-started-with-claude-duet)
 - [Claude Duet 시작하기 (공식 지원 문서 한국어판)](https://support.claude.com/ko/articles/17631495)
+- [Claude Changelog: Claude Duet is out of research preview (12월 10일, Team 12월 17일 켜짐 안내)](https://claude.com/changelog/claude-duet-out-of-research-preview)
 - [Claude Duet 제품 페이지](https://claude.com/product/claude-duet)
 - [9to5Mac: Claude Duet drops waitlist, expands to more than 150 countries (12월 10일)](https://9to5mac.com/2026/12/10/claude-duet-drops-waitlist-expands-to-more-than-150-countries/)
 - [TechCrunch: Claude Duet app is Anthropic's bet on agents (10월 22일)](https://techcrunch.com/2026/10/22/claude-duet-app-is-anthropics-bet-on-agents/)
