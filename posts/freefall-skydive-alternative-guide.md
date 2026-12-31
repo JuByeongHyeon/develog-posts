@@ -1,4 +1,4 @@
-# Freefall 사용법, 별 2.5만 스카이다이브 무료 오픈소스 대안, 권한 주기 전에 확인하는 법
+# Freefall 사용법, 별 4.5만 스카이다이브 무료 오픈소스 대안, 권한 주기 전에 확인하는 법
 
 > 디벨로그에서 쓴 글 · 2026-12-18
 >
@@ -6,13 +6,15 @@
 
 ## Freefall이란?
 
-챗GPT 스카이다이브(Skydive)는 계속 쓰려면 유료 Pro 요금제가 있어야 하고, Plus는 2027년 1월 2일(미국 시간)까지 일주일에 1시간만 무료예요. Freefall(프리폴)은 그 무료 오픈소스 대안으로 나온 맥 앱이에요. 말로 시키면 화면을 보고 마우스와 키보드를 대신 움직여 주고, OpenAI, Anthropic, Gemini부터 내 컴퓨터의 Ollama까지 모델을 골라 쓸 수 있어요. 2026년 12월 15일에 공개된 뒤 사흘 만에 GitHub 별이 약 2만 5,700개가 됐어요(12월 18일 아침 기준).
+챗GPT 스카이다이브(Skydive)는 계속 쓰려면 유료 Pro 요금제가 있어야 하고, Plus는 2027년 1월 2일(미국 시간)까지 일주일에 1시간만 무료예요. Freefall(프리폴)은 그 무료 오픈소스 대안으로 나온 맥 앱이에요. 말로 시키면 화면을 보고 마우스와 키보드를 대신 움직여 주고, OpenAI, Anthropic, Gemini부터 내 컴퓨터의 Ollama까지 모델을 골라 쓸 수 있어요. 2026년 12월 15일에 공개됐고, GitHub 별은 약 4만 5,700개예요(12월 28일 기준).
+
+**12월 28일 추가: 0.3.1 이하를 깔았다면 0.3.2로 바꾸세요.** 이 글에서 처음 쓴 0.3.0에는 비밀번호 칸 앞에서 먼저 묻는 확인을 건너뛸 수 있는 [보안 문제](https://github.com/walidboulanouar/freefall/security/advisories)가 있었어요. 0.3.1에서 고쳐졌고, 0.3.2에서는 빠져 있던 다른 확인도 채워졌어요. 맥 앱은 아직 새 판을 알려 주지 않으니 릴리스 페이지에서 직접 받아야 해요. 설치 명령을 0.3.2로 바꾸고 설치와 드라이런을 다시 테스트해봤습니다. 걸린 시간과 표의 숫자는 0.3.0으로 잰 값이에요.
 
 12월 19일 추가: 스카이다이브가 12월 18일부터 윈도우에서도 되고 Plus도 2027년 1월 2일(미국 시간)까지 일주일에 1시간 무료가 돼, 스카이다이브 쪽 설명을 OpenAI 도움말 기준으로 고쳤어요. Freefall 시험 내용은 그대로예요.
 
 > **바로 하는 법 (10분, 맥 앱 설치)**
 >
-> 1. Apple silicon 맥(macOS 14 이상)에서 GitHub 릴리스의 Freefall-macOS.dmg를 받아 Freefall을 Applications 폴더로 끌어다 놓고 한 번 열어요.
+> 1. Apple silicon 맥(macOS 14 이상)에서 GitHub 릴리스의 Freefall-macOS.dmg(0.3.2 이상)를 받아 Freefall을 Applications 폴더로 끌어다 놓고 한 번 열어요.
 > 2. macOS가 막으면 System Settings의 Privacy & Security에서 Open Anyway를 눌러요. 아직 Apple 개발자 서명이 없어서 처음 한 번만 필요해요.
 > 3. 첫 화면의 See it work first를 눌러 scroll down이 드라이런(계획만 세우고 아무것도 누르지 않는 모드)으로 도는 것부터 봐요. 모델도 키도 권한도 필요 없어요.
 > 4. 실제로 쓰려면 권한 세 가지(화면 및 시스템 오디오 녹음, 손쉬운 사용, 마이크)를 켜고 모델 키를 넣어요. 멈출 때는 Esc를 두 번 눌러요.
@@ -40,13 +42,13 @@ Freefall은 맥 앱에 권한을 주기 전에, API 키 없이 드라이런으�
 
 
 
-| 준비물      | 제가 쓴 것                     |
-| -------- | -------------------------- |
-| Freefall | v0.3.0 (커밋 8fc22dd)        |
-| Python   | 3.11.2                     |
-| Rust     | 1.100.1                    |
-| 시험 이미지   | rust:1-bookworm            |
-| 맥 앱을 쓸 때 | macOS 14 이상, Apple silicon |
+| 준비물      | 제가 쓴 것                                                |
+| -------- | ----------------------------------------------------- |
+| Freefall | v0.3.0 (커밋 8fc22dd), 12월 28일 재확인은 v0.3.2 (커밋 23c2f77) |
+| Python   | 3.11.2                                                |
+| Rust     | 1.100.1                                               |
+| 시험 이미지   | rust:1-bookworm                                       |
+| 맥 앱을 쓸 때 | macOS 14 이상, Apple silicon                            |
 
 
 ## 1. Freefall을 맥에 설치하려면?
@@ -83,7 +85,7 @@ Freefall에서 계획을 세우는 쪽(brain, 파이썬 프로그램)은 저장�
 ```bash
 git clone https://github.com/walidboulanouar/freefall ~/freefall
 cd ~/freefall
-git checkout v0.3.0
+git checkout v0.3.2
 python3 -m venv .venv
 .venv/bin/pip install -e ".[dev]"
 .venv/bin/freefall --version
@@ -92,7 +94,7 @@ python3 -m venv .venv
 ```
 
 ```text
-freefall 0.3.0
+freefall 0.3.2
 …
 Provider keys (env var names only, values never printed):
   openai             missing (OPENAI_API_KEY)
@@ -147,18 +149,18 @@ README의 리눅스 미리보기 안내는 AppImage 하나로 freefall brain과 
 Freefall은 실행마다 기록 파일(jsonl)을 남기고, freefall replay로 그 기록을 다시 볼 수 있어요. 파일 이름은 실행마다 달라요.
 
 ```bash
-.venv/bin/freefall replay ~/freefall-runs/s_2f9f5df369d0458cbfa01d8dd73955a0.jsonl
+.venv/bin/freefall replay ~/freefall-runs/s_5903398ae9d44bf69c571bfa33aa8dc7.jsonl
 
 ```
 
 ```text
-[  0.003] turn 1 frame #1
+[  0.002] turn 1 frame #1
            | say "This is a dry run. I plan every click and key, and post nothing."
            | move 640 360
            | click 640 360
-           | type "hello from Freefall"
+           | type [typed 19 chars: text]
            | done "dry run finished, nothing was sent to your apps"
-[  0.016] done: dry run finished, nothing was sent to your apps
+[  0.004] done: dry run finished, nothing was sent to your apps
 …
 
 ```
@@ -167,7 +169,7 @@ Freefall은 실행마다 기록 파일(jsonl)을 남기고, freefall replay로 �
 
 &nbsp;
 
-"search for Jev in the browser"를 넣었던 실행의 기록인데, 계획은 말하기, 마우스 옮기기, 클릭, 글자 입력, 끝내기 다섯 줄이었고 16ms 안에 끝났어요. 기록 파일은 소유자만 읽고 쓸 수 있는 권한(600)으로 저장됐는데, 입력하려던 글자가 그대로 남으니 필요 없으면 폴더째 지우면 돼요.
+"search for Jev in the browser"를 넣었던 실행의 기록인데, 계획은 말하기, 마우스 옮기기, 클릭, 글자 입력, 끝내기 다섯 줄이었고 0.3.2에서 4ms 안에 끝났어요(위 그림은 0.3.0 때 결과예요). 기록 파일은 소유자만 읽고 쓸 수 있는 권한(600)으로 저장돼요. 0.3.0은 입력하려던 글자를 그대로 남겼는데, 0.3.2에서는 위처럼 글자 수만 남았어요. 그래도 내가 시킨 말은 남을 수 있으니, 필요 없으면 폴더째 지우면 돼요.
 
 ## 5. Freefall 모드 4가지는 어떻게 다른가요?
 
@@ -186,7 +188,7 @@ Freefall에는 Dry-run, Background, Drive, Guide 네 가지 모드가 있고, �
 | Guide             | 말로 설명하고 화면에서 가리키기만 해요. 클릭이나 입력은 하지 않아요                   |
 
 
-앱은 보내기, 삭제, 결제, 비밀번호 입력 전에만 먼저 물어보고, 어느 모드에서든 Esc를 1초 안에 두 번 누르면 모두 멈춰요. 명령줄은 --live를 붙이지 않으면 드라이런이에요.
+앱은 보내기, 삭제, 결제, 비밀번호 입력, 앱 종료, 재시동, 시스템 권한 창 앞에서 먼저 물어보고, 어느 모드에서든 Esc를 1초 안에 두 번 누르면 모두 멈춰요. 명령줄은 --live를 붙이지 않으면 드라이런이에요.
 
 거부하는 경우 두 가지도 확인해보았습니다. 리눅스 클라이언트에 --mode background를 앱 이름 없이 주면 실행을 거부했고, 파이썬 쪽 freefall run에 Demo 모델과 --live를 같이 줘도 거부했어요.
 
@@ -227,7 +229,7 @@ decider openai:gpt-6-luna: key missing, using offline 'local' decider
 
 Freefall의 보안 검사 판정은 "주의"예요(공개 코드를 따로 읽어 본 결과). 악성 동작은 찾지 못했지만 화면과 목소리를 다루는 앱이라 깔기 전에 알아 둘 것이 있어요.
 
-- 배포 파일에 Apple 서명과 공증(Apple이 악성 코드가 없는지 미리 검사하는 절차)이 없고, 한 줄 설치는 같은 릴리스에 올라온 SHA256SUMS와만 대조해요. 파일이 깨졌는지는 알 수 있어도 누가 올렸는지까지 보증하지는 못하니, 판을 정해 릴리스 페이지에서 직접 받는 쪽이 나아요.
+- 배포 파일에 Apple 서명과 공증(Apple이 악성 코드가 없는지 미리 검사하는 절차)이 없고, 한 줄 설치는 같은 릴리스에 올라온 SHA256SUMS와만 대조해요. 파일이 깨졌는지는 알 수 있어도 누가 올렸는지까지 보증하지는 못하니, 판을 정해 릴리스 페이지에서 직접 받는 쪽이 나아요. 지금은 0.3.2 이상을 받으세요.
 - 로컬 모델이 아니면 화면 전체(Private 모드면 한 앱의 창), 말하는 동안의 목소리, 쓰고 있는 앱의 글자가 내가 고른 모델 제공사로 가요. README는 텔레메트리(사용 기록 수집)가 없다고 적었어요.
 - 앱 기본값이 실제로 움직이는 Background 모드예요. 처음에는 Dry-run으로 두고, Settings > Safety의 보내기, 삭제, 결제 확인은 끄지 않는 걸 권해요.
 
@@ -352,6 +354,8 @@ README에는 --stt-language에 ko를 주면 음성 인식과 계획 모델에 �
 - [Freefall GitHub 저장소](https://github.com/walidboulanouar/freefall)
 - [Freefall v0.3.0 README](https://github.com/walidboulanouar/freefall/blob/v0.3.0/README.md)
 - [Freefall v0.3.0 릴리스](https://github.com/walidboulanouar/freefall/releases/tag/v0.3.0)
+- [Freefall v0.3.2 릴리스](https://github.com/walidboulanouar/freefall/releases/tag/v0.3.2)
+- [Freefall 보안 권고 목록](https://github.com/walidboulanouar/freefall/security/advisories)
 - [모델·속도 벤치마크(BENCHMARKS.md)](https://github.com/walidboulanouar/freefall/blob/v0.3.0/BENCHMARKS.md)
 - [만든 사람의 소개 글(X)](https://x.com/WalidBou07/status/2132636600739778992)
 - [OpenAI 도움말, Skydive holiday promo (Plus 무료 프로모션)](https://help.openai.com/en/articles/20001753-skydive-holiday-promo)

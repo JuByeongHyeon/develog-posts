@@ -4,6 +4,10 @@
 >
 > https://develog.develrocket.com/@wnqudgus1234/claude-code-letter-free-stickers
 
+크리스마스에 클로드가 주는 무료 선물이에요. 유료 구독자라면 클로드 코드에 /letter를 쳐서 스티커 4장을 신청할 수 있고, 재고가 남아 있으면 1월 3일까지예요.
+
+다른 AI 서비스의 혜택은 여기에 모았어요: [힉스필드 크리스마스 할인과 AI 혜택 모음](https://develog.develrocket.com/@wnqudgus1234/ai-christmas-deals-2026)
+
 ## 클로드 코드(Claude Code) 무료 스티커란?
 
 클로드 코드(Claude Code) 무료 스티커는 앤트로픽이 연말 홀리데이 프로모션으로 Pro·Max·Ultra·Team 구독자(체험판 포함)에게 4장 세트를 무료로 보내 주는 한정 이벤트예요. 터미널에서 슬래시 명령어 하나만 치면 감사 편지가 열리고, 바로 배송 신청 화면으로 이어져요. 2026년 12월 22일 한국어 스레드에 신청 제보가 올라왔고, 공식 지원 문서 기준으로 재고가 소진되거나 2027년 1월 3일이 지나면 마감돼요.
@@ -99,7 +103,7 @@ Claude Code 편지 문구가 나오면 안내에 따라 `Enter`로 편지를 넘
 
 ## 클로드(Claude) 홀리데이 프로모션에서 함께 챙길 혜택은?
 
-같은 기간 대상 유료 플랜은 사용량 2배와 무료 초기화 1회도 받을 수 있어요. 무료 초기화는 한국 시간 12월 25일 오후 4시 59분에 사라지니 [이 글](https://develog.develrocket.com/@wnqudgus1234/claude-opus-sonnet-56)에서 먼저 확인해 보세요.
+같은 기간 대상 유료 플랜은 사용량 2배도 자동으로 적용되고, 한국 시간 2027년 1월 4일 오전 9시에 끝나요. 함께 주던 무료 초기화 1회는 12월 25일에 끝났어요. 자세한 조건은 [이 글](https://develog.develrocket.com/@wnqudgus1234/claude-opus-sonnet-56)에 정리했어요.
 
 ## 해 보니
 
